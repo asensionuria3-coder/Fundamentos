@@ -1,0 +1,13 @@
+# Datos que genera el Reto 03 al ejecutarse
+datos_csv/
+
+# Archivos que crea Python
+__pycache__/
+.venv/
+
+# Ejecutables del Reto 04
+*.exe
+dados
+
+# Configuración del editor
+.vscode/
